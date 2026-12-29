@@ -346,3 +346,9 @@ with compound selection vs. terrain vs. rider inputs.
 - SVG for contact patch visualizer and gauge
 - Google Fonts: Barlow Condensed + Share Tech Mono
 - No external state management, no localStorage, all values computed inline
+
+## License
+
+© 2026 Post Millennium Renaissance. All rights reserved. Patent documents and third-party images are not covered.
+
+Code, data, studies and images by others stay with their owners, under their own licenses. See [LICENSE](LICENSE).

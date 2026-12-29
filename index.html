@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- © 2026 Post Millennium Renaissance. All rights reserved. Patent documents and third-party images are not covered. See LICENSE. https://www.postmillenniumrenaissance.com/ -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -13,6 +14,11 @@
     .results{display:grid;gap:14px}.top-result{display:flex;align-items:center;justify-content:space-between;gap:16px}.score{font-size:42px;font-weight:800;color:var(--amber);font-variant-numeric:tabular-nums}.verdict{padding:5px 10px;border:1px solid currentColor;border-radius:999px;font-weight:700;font-size:12px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.metric{background:var(--panel2);border-radius:8px;padding:10px}.metric-head{display:flex;justify-content:space-between;gap:6px;font-size:13px}.metric strong{font-variant-numeric:tabular-nums}.meter{height:6px;border-radius:6px;background:#273143;margin-top:8px;overflow:hidden}.meter span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--blue),var(--green))}.charts{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card h2{margin-bottom:3px}.card p{margin:0;color:var(--muted);font-size:13px}.chart{width:100%;height:auto;display:block;margin-top:10px}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted)}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}.coeffs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.coeff{background:var(--panel2);padding:8px;border-radius:7px}.coeff small{display:block;color:var(--muted)}.coeff b{font-variant-numeric:tabular-nums}.notice{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}.patch-wrap{display:flex;gap:14px;align-items:center}.patch{width:150px;max-width:40%;height:auto}.foot{max-width:1200px;margin:0 auto 24px;padding:0 20px;color:var(--muted);font-size:12px}
     @media(max-width:850px){main{grid-template-columns:1fr;padding:12px}.charts{grid-template-columns:1fr 1fr}.metrics{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){header{padding:18px 14px}main{padding:10px}.charts{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.card,section{padding:13px}.top-result{align-items:flex-start}.score{font-size:36px}}
   </style>
+<style>/* PMR rights notice. Colors come from the page, so every theme works. Link tap areas are expanded to 40px by ::after. */
+.pmr-license{box-sizing:border-box;position:relative;z-index:1;clear:both;width:100%;margin:24px 0 0;padding:10px 16px 14px;border-top:1px solid rgba(128,128,128,.35);background:transparent;color:inherit;font-family:inherit;font-size:12px;line-height:20px;text-align:center;letter-spacing:normal;text-transform:none}
+.pmr-license p{margin:0 auto;padding:0;max-width:none;font:inherit;color:inherit}
+.pmr-license a{position:relative;display:inline;color:inherit;text-decoration:underline}
+.pmr-license a::after{content:"";position:absolute;left:-6px;right:-6px;top:-10px;bottom:-10px}</style>
 </head>
 <body>
 <header><h1>MTB Tread Performance Simulator</h1><p>A simplified conceptual model for exploring tire, terrain, and riding-condition trade-offs.</p></header>
@@ -79,5 +85,6 @@
   document.querySelectorAll('[data-knob]').forEach(b=>b.addEventListener('click',()=>{state.knob=+b.dataset.knob;render()}));document.querySelectorAll('input,select').forEach(el=>el.addEventListener('input',render));render();
 })();
 </script>
+<div class="pmr-license"><p>&copy; 2026 <a href="https://www.postmillenniumrenaissance.com/" target="_top">Post Millennium Renaissance</a>. All rights reserved. Patent documents and third-party images are not covered.</p></div>
 </body>
 </html>
